@@ -1,0 +1,152 @@
+:root{
+  --preto:#0A0D0B;
+  --grafite:#121814;
+  --card:#171F1A;
+  --linha:rgba(255,255,255,.12);
+  --lima:#8BD100;
+  --lima-esc:#6FA800;
+  --branco:#FFFFFF;
+  --suave:rgba(255,255,255,.72);
+  --amarelo:#FFCC00;
+  --azul:#45AEFF;
+  --vermelho:#FF2A2A;
+  --raio:18px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Inter',system-ui,sans-serif;background:var(--preto);color:var(--branco);line-height:1.6;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit}
+h1,h2,h3{font-family:'Anton',Impact,sans-serif;font-weight:400;text-transform:uppercase;line-height:1.02;letter-spacing:.01em}
+.wrap{max-width:1160px;margin:0 auto;padding:0 24px}
+.narrow{max-width:780px}
+.lima{color:var(--lima)}
+
+/* topo */
+.nav{position:fixed;inset:0 0 auto 0;z-index:20;display:flex;justify-content:space-between;align-items:center;padding:14px 28px;background:linear-gradient(#0A0D0B,rgba(10,13,11,.0))}
+.nav-logo img{height:46px;width:auto}
+.nav nav{display:flex;align-items:center;gap:26px;font-size:14px;font-weight:500}
+.nav nav a{text-decoration:none;color:var(--suave)}
+.nav nav a:hover{color:#fff}
+
+/* botoes */
+.btn{display:inline-block;background:var(--lima);color:#0A0D0B;font-weight:700;font-size:15px;letter-spacing:.04em;text-transform:uppercase;text-decoration:none;padding:15px 30px;border-radius:999px;border:2px solid var(--lima)}
+.btn:hover{background:#A4EC10;border-color:#A4EC10}
+.btn-sm{padding:10px 20px;font-size:13px}
+.btn-lg{padding:20px 44px;font-size:17px}
+.btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.55)}
+.btn-ghost:hover{background:rgba(255,255,255,.1);border-color:#fff}
+
+/* hero: unico bloco com movimento */
+.hero{position:relative;min-height:100vh;display:flex;align-items:flex-end;overflow:hidden;padding:140px 0 80px}
+.hero-bg{position:absolute;inset:0;background-size:cover;background-position:center;animation:zoom 22s ease-in-out infinite alternate}
+@keyframes zoom{from{transform:scale(1)}to{transform:scale(1.08)}}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,13,11,.55) 0%,rgba(10,13,11,.35) 35%,rgba(10,13,11,.92) 100%),linear-gradient(90deg,rgba(10,13,11,.8) 0%,rgba(10,13,11,0) 70%)}
+.hero .wrap{position:relative;z-index:2;width:100%}
+.hero-logo{width:min(440px,78vw);margin-bottom:28px}
+.eyebrow{display:inline-block;background:var(--lima);color:#0A0D0B;font-weight:700;font-size:13px;letter-spacing:.14em;text-transform:uppercase;padding:7px 16px;border-radius:6px;margin-bottom:22px}
+.hero h1{font-size:clamp(54px,9.5vw,132px);max-width:900px;margin-bottom:22px}
+.lead{max-width:560px;font-size:19px;color:var(--suave);margin-bottom:34px}
+.hero-actions{display:flex;flex-wrap:wrap;gap:14px}
+
+/* aneis da Central Sports como divisor */
+.aneis{display:flex;justify-content:center;gap:0;padding:0}
+.aneis i{width:34px;height:34px;border-radius:50%;border:4px solid;margin-left:-9px}
+.aneis i:nth-child(1){border-color:var(--amarelo)}
+.aneis i:nth-child(2){border-color:var(--azul)}
+.aneis i:nth-child(3){border-color:var(--vermelho)}
+
+/* faixa de numeros */
+.numeros{background:var(--lima);color:#0A0D0B}
+.numeros .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;padding-top:34px;padding-bottom:34px;text-align:center}
+.numeros b{display:block;font-family:'Anton',sans-serif;font-weight:400;font-size:clamp(40px,6vw,68px);line-height:1}
+.numeros span{font-weight:600;font-size:13px;letter-spacing:.1em;text-transform:uppercase}
+
+/* secoes */
+.sec{padding:104px 0}
+.sec-alt{background:var(--grafite)}
+.sec h2{font-size:clamp(40px,6vw,76px);margin-bottom:16px}
+.sub{color:var(--suave);font-size:18px;max-width:640px;margin-bottom:48px}
+.etiqueta{display:block;color:var(--lima);font-weight:700;font-size:13px;letter-spacing:.18em;text-transform:uppercase;margin-bottom:14px}
+
+.duas{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center}
+.foto{border-radius:var(--raio);overflow:hidden;aspect-ratio:4/5;position:relative}
+.foto img{width:100%;height:100%;object-fit:cover}
+.passos{display:grid;gap:18px;margin-top:8px}
+.passo{display:grid;grid-template-columns:56px 1fr;gap:18px;align-items:start;padding-bottom:18px;border-bottom:1px solid var(--linha)}
+.passo b{font-family:'Anton',sans-serif;font-weight:400;font-size:36px;color:var(--lima);line-height:1}
+.passo h3{font-size:26px;margin-bottom:4px}
+.passo p{color:var(--suave);font-size:16px}
+
+/* equipes */
+.equipes{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:40px}
+.equipe{border-radius:var(--raio);padding:26px 20px;text-align:center;font-family:'Anton',sans-serif;font-size:30px;text-transform:uppercase;letter-spacing:.03em}
+.eq-azul{background:#1E6BE0}
+.eq-branco{background:#F4F4F4;color:#0A0D0B}
+.eq-verde{background:#1FA85A}
+.eq-amarelo{background:#FFCC00;color:#0A0D0B}
+
+/* ganhos */
+.ganhos{list-style:none;display:grid;gap:12px;margin-top:8px}
+.ganhos li{display:flex;align-items:center;gap:16px;padding:18px 22px;background:var(--card);border:1px solid var(--linha);border-radius:14px;font-weight:600;font-size:18px}
+.ganhos li::before{content:"";flex:none;width:26px;height:26px;border-radius:50%;background:var(--lima) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M5 12.5l4.5 4.5L19 7.5' fill='none' stroke='%230A0D0B' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/70% no-repeat}
+
+/* encontros */
+.encontros{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.encontros li{position:relative;background:var(--card);border:1px solid var(--linha);border-radius:var(--raio);padding:28px 26px 26px}
+.encontros .n{font-family:'Anton',sans-serif;font-size:64px;line-height:1;color:var(--lima);margin-bottom:6px}
+.encontros h3{font-size:28px;margin-bottom:6px}
+.encontros p{color:var(--suave);font-size:15px}
+.encontros .festa{background:linear-gradient(160deg,#1c2c10,#171F1A)}
+
+/* galeria */
+.galeria{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:210px;gap:12px}
+.galeria img{width:100%;height:100%;object-fit:cover;border-radius:14px}
+.galeria .g2{grid-column:span 2}
+.galeria .gv{grid-row:span 2}
+
+/* depoimentos */
+.depo{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.depo blockquote{background:var(--card);border:1px solid var(--linha);border-radius:var(--raio);padding:36px 34px}
+.depo blockquote::before{content:"\201C";display:block;font-family:'Anton',sans-serif;font-size:84px;line-height:.7;color:var(--lima);margin-bottom:12px}
+.depo p{font-size:18px;margin-bottom:22px}
+.depo cite{font-style:normal;font-weight:700;display:block}
+.depo cite small{display:block;font-weight:400;color:var(--suave);font-size:14px}
+
+/* marcas */
+.marcas{display:grid;grid-template-columns:repeat(auto-fill,minmax(168px,1fr));gap:12px}
+.marcas div{background:#fff;border-radius:14px;height:104px;display:flex;align-items:center;justify-content:center;padding:18px 20px}
+.marcas img{max-height:100%;max-width:100%;object-fit:contain}
+
+/* faq */
+details{border-bottom:1px solid var(--linha);padding:22px 0}
+summary{cursor:pointer;font-weight:600;font-size:19px;list-style:none;display:flex;justify-content:space-between;gap:20px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--lima);font-size:26px;line-height:1}
+details[open] summary::after{content:"\2212"}
+details p{margin-top:14px;color:var(--suave)}
+
+/* chamada final */
+.cta{position:relative;text-align:center;overflow:hidden;padding:120px 0}
+.cta-bg{position:absolute;inset:0;background-size:cover;background-position:center}
+.cta::after{content:"";position:absolute;inset:0;background:rgba(10,13,11,.82)}
+.cta .wrap{position:relative;z-index:2}
+.cta .sub{margin-left:auto;margin-right:auto}
+
+.foot{background:#050706;padding:56px 0 40px;text-align:center}
+.foot img{height:64px;width:auto;margin:0 auto 18px}
+.foot p{color:var(--suave);font-size:15px;margin-bottom:6px}
+.foot .small{font-size:13px;opacity:.6;margin-top:18px}
+.foot a{text-decoration:none;border-bottom:1px solid var(--lima)}
+
+@media(max-width:860px){
+  .nav nav a:not(.btn){display:none}
+  .numeros .wrap{grid-template-columns:repeat(2,1fr)}
+  .duas,.depo{grid-template-columns:1fr}
+  .encontros{grid-template-columns:1fr}
+  .equipes{grid-template-columns:repeat(2,1fr)}
+  .galeria{grid-template-columns:repeat(2,1fr);grid-auto-rows:170px}
+  .sec{padding:72px 0}
+  .foto{aspect-ratio:4/3}
+}
+@media(prefers-reduced-motion:reduce){.hero-bg{animation:none}}

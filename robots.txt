@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Disallow: /patrocinio/
+Sitemap: https://centralesport.com.br/sitemap.xml
