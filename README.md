@@ -1,7 +1,7 @@
 # Desafio ForLife (Central Sports)
 
 Landing page do evento Desafio ForLife, 7ª edição (março de 2027).
-Site estático, mesma estrutura do Soul Experience. Domínio: centralesport.com.br
+Site estático, mesma estrutura do Soul Experience. Domínio: centralsport.com.br
 
 ## Como editar
 - Textos: `index.html`
