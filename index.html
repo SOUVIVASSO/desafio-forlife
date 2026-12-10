@@ -3,83 +3,87 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Desafio ForLife 2027 | 30 dias para mudar de vida | Central Sports</title>
-<meta name="claude:search" content="Landing page do Desafio ForLife, evento de emagrecimento e bem-estar de 30 dias da Central Sports, 7ª edição em março de 2027. Visual escuro com verde limão, fotos reais do evento, calendário de 6 encontros, equipes por cor, depoimentos, marcas parceiras e perguntas frequentes. Parecido com a landing page de um evento esportivo.">
-<meta name="description" content="Desafio ForLife, 7ª edição: 30 dias de desafio de emagrecimento e bem-estar, 6 encontros, equipes, nutricionistas e coachs. Março de 2027, Fortaleza.">
-<meta property="og:title" content="Desafio ForLife | 7ª edição, março de 2027">
-<meta property="og:description" content="30 dias de desafio, 6 encontros, equipes, nutricionistas e coachs. Um evento Central Sports.">
-<meta property="og:type" content="website">
-<meta property="og:image" content="assets/edicoes/10-treino-its-time-for-change.webp">
-<meta name="theme-color" content="#0A0D0B">
+<title>Desafio ForLife · 7ª edição | Fortaleza</title>
+<meta name="description" content="Desafio ForLife, 7ª edição: 30 dias de desafio de emagrecimento e bem-estar em Fortaleza, com 6 encontros, equipes, nutricionistas e coachs. Março de 2027. Um evento Central Sports.">
+<link rel="canonical" href="https://centralsport.com.br/">
 <link rel="icon" href="assets/favicon.png" type="image/png">
 <link rel="shortcut icon" href="favicon.ico">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/style.css">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Desafio ForLife · 7ª edição | Fortaleza">
+<meta property="og:description" content="30 dias de desafio, 6 encontros, equipes, nutricionistas e coachs. Março de 2027. Um evento Central Sports.">
+<meta property="og:image" content="https://centralsport.com.br/assets/edicoes/10-treino-its-time-for-change.webp">
+<meta property="og:url" content="https://centralsport.com.br/">
+<meta name="theme-color" content="#0E2118">
+<link rel="preload" href="assets/fonts/plus-jakarta-sans.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/unbounded.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/style.css?v=2">
 </head>
 <body>
 
 <header class="nav">
-  <a class="nav-logo" href="#topo" aria-label="Desafio ForLife"><img src="assets/logos/forlife-branco.png" alt="Desafio ForLife"></a>
-  <nav>
-    <a href="#como-funciona">Como funciona</a>
-    <a href="#encontros">Encontros</a>
-    <a href="#edicoes">Edições</a>
-    <a href="#marcas">Marcas</a>
-    <a href="#faq">Dúvidas</a>
-    <a class="btn btn-sm" href="#inscricao">Quero participar</a>
-  </nav>
+  <div class="wrap nav-inner">
+    <a class="nav-brand" href="#topo" aria-label="Desafio ForLife"><img src="assets/logos/forlife-branco.png" alt="Desafio ForLife"></a>
+    <nav class="nav-links">
+      <a href="#topo">Início</a>
+      <a href="#desafio">Desafio</a>
+      <a href="#encontros">Encontros</a>
+      <a href="#edicoes">Edições</a>
+      <a href="#faq">Dúvidas</a>
+    </nav>
+    <div class="nav-right"><a class="nav-cta" href="#lista">Lista de espera</a></div>
+  </div>
 </header>
 
 <main id="topo">
 
-<!-- HERO -->
+<!-- ABERTURA -->
 <section class="hero">
-  <div class="hero-bg" style="background-image:url('assets/edicoes/10-treino-its-time-for-change.webp')"></div>
-  <div class="wrap">
-    <span class="eyebrow">7ª edição &middot; Março de 2027</span>
-    <h1>30 dias para<br><span class="lima">mudar de vida.</span></h1>
-    <p class="lead">O desafio de bem-estar mais conhecido da cidade. Equipes, treinos, nutrição e seis encontros que você não vai esquecer.</p>
+  <div class="hero-inner">
+    <img class="hero-logo" src="assets/logos/forlife-branco.png" alt="Desafio ForLife">
+    <div class="hero-por"><span>Um evento</span><img src="assets/logos/central-sports-branco.png" alt="Central Sports"></div>
+    <h1>Vem aí a 7ª edição: <em>30 dias para mudar de vida.</em></h1>
+    <p class="lede">Um desafio de bem-estar com equipes, treinos, nutrição e seis encontros em Fortaleza.</p>
+    <p class="hero-data">Março de 2027</p>
     <div class="hero-actions">
-      <a class="btn btn-lg" href="#inscricao">Quero participar</a>
-      <a class="btn btn-lg btn-ghost" href="#como-funciona">Como funciona</a>
+      <a class="btn btn-primary" href="#lista">Entrar na lista de espera</a>
+      <a class="btn btn-ghost" href="#desafio">Como funciona</a>
     </div>
   </div>
 </section>
 
-<section class="numeros">
-  <div class="wrap">
-    <div><b>30</b><span>dias de desafio</span></div>
-    <div><b>6</b><span>encontros</span></div>
-    <div><b>4</b><span>equipes por cor</span></div>
-    <div><b>6</b><span>edições realizadas</span></div>
+<div class="stats">
+  <div class="wrap stats-inner">
+    <div class="stat"><b>30</b><span>dias de desafio</span></div>
+    <div class="stat"><b>6</b><span>encontros</span></div>
+    <div class="stat"><b>4</b><span>equipes por cor</span></div>
+    <div class="stat"><b>6</b><span>edições realizadas</span></div>
   </div>
-</section>
+</div>
 
 <!-- COMO FUNCIONA -->
-<section class="sec" id="como-funciona">
+<section id="desafio">
   <div class="wrap duas">
     <div>
-      <span class="etiqueta">Como funciona</span>
+      <span class="eyebrow">O desafio</span>
       <h2>Uma competição contra você mesmo.</h2>
+      <p class="lede">Durante 30 dias você faz parte de uma equipe, treina com acompanhamento e cuida da alimentação com apoio de profissionais.</p>
       <div class="passos">
-        <div class="passo"><b>01</b><div><h3>Você entra numa equipe</h3><p>Grupos de até 50 pessoas competem entre si ao longo de 30 dias.</p></div></div>
-        <div class="passo"><b>02</b><div><h3>Acompanhamento na semana</h3><p>Coachs incentivam e supervisionam a prática esportiva, e nutricionistas acompanham a dieta de cada um.</p></div></div>
+        <div class="passo"><b>01</b><div><h3>Você entra numa equipe</h3><p>Grupos de até 50 pessoas competem entre si ao longo dos 30 dias.</p></div></div>
+        <div class="passo"><b>02</b><div><h3>Acompanhamento na semana</h3><p>Coachs supervisionam a prática esportiva e nutricionistas acompanham a dieta de cada um.</p></div></div>
         <div class="passo"><b>03</b><div><h3>Sábados de desafio</h3><p>Encontros em lugares diferentes, com dinâmicas que unem as equipes e valem pontos.</p></div></div>
-        <div class="passo"><b>04</b><div><h3>Vence quem mais pontuar</h3><p>No fim dos 30 dias, a equipe com mais pontos leva o desafio e os prêmios.</p></div></div>
+        <div class="passo"><b>04</b><div><h3>Vence quem mais pontuar</h3><p>No fim, a equipe com mais pontos leva o desafio e os prêmios.</p></div></div>
       </div>
     </div>
     <div class="foto"><img src="assets/edicoes/18-grupo-quadra.webp" alt="Participantes do Desafio ForLife comemorando em uma quadra" loading="lazy"></div>
   </div>
 </section>
 
-<!-- EQUIPES + GANHOS -->
-<section class="sec sec-alt" id="ganhos">
+<!-- GANHOS -->
+<section class="sec-dark" id="ganhos">
   <div class="wrap duas">
     <div class="foto"><img src="assets/edicoes/19-abraco-bikes.webp" alt="Participantes se abraçando durante o desafio" loading="lazy"></div>
     <div>
-      <span class="etiqueta">O que você ganha</span>
+      <span class="eyebrow">O que você ganha</span>
       <h2>Mais que peso na balança.</h2>
       <ul class="ganhos">
         <li>Perda de peso</li>
@@ -88,25 +92,20 @@
         <li>Novos amigos e parceiros</li>
         <li>Melhora na saúde física e mental</li>
       </ul>
-    </div>
-  </div>
-  <div class="wrap">
-    <div class="equipes">
-      <div class="equipe eq-azul">Azul</div>
-      <div class="equipe eq-branco">Branco</div>
-      <div class="equipe eq-verde">Verde</div>
-      <div class="equipe eq-amarelo">Amarelo</div>
+      <div class="equipes" aria-label="Equipes">
+        <span class="equipe eq-azul">Azul</span><span class="equipe eq-branco">Branco</span><span class="equipe eq-verde">Verde</span><span class="equipe eq-amarelo">Amarelo</span>
+      </div>
     </div>
   </div>
 </section>
 
 <!-- ENCONTROS -->
-<section class="sec" id="encontros">
-  <div class="wrap">
-    <span class="etiqueta">Calendário</span>
+<section id="encontros">
+  <div class="wrap center">
+    <span class="eyebrow">Programação</span>
     <h2>6 encontros em 30 dias.</h2>
-    <p class="sub">Uma festa de abertura, quatro sábados de desafio e uma festa de encerramento com premiação. Datas e locais serão divulgados em breve.</p>
-    <ol class="encontros">
+    <p class="lede">Uma festa de abertura, quatro sábados de desafio e uma festa de encerramento com premiação. Datas e locais serão confirmados em breve.</p>
+    <ol class="prog" style="text-align:left">
       <li class="festa"><div class="n">01</div><h3>Festa de abertura</h3><p>Data e local em breve.</p></li>
       <li><div class="n">02</div><h3>Sábado 1</h3><p>Desafio da manhã. Data e local em breve.</p></li>
       <li><div class="n">03</div><h3>Sábado 2</h3><p>Desafio da manhã. Data e local em breve.</p></li>
@@ -118,11 +117,11 @@
 </section>
 
 <!-- EDICOES -->
-<section class="sec sec-alt" id="edicoes">
-  <div class="wrap">
-    <span class="etiqueta">Edições anteriores</span>
+<section class="sec-dark" id="edicoes">
+  <div class="wrap center">
+    <span class="eyebrow">Edições anteriores</span>
     <h2>Quem já viveu, volta.</h2>
-    <p class="sub">Seis edições de muita energia, amizade e transformação.</p>
+    <p class="lede">Seis edições de muita energia, amizade e transformação.</p>
     <div class="galeria">
       <img class="g2" src="assets/edicoes/38-festa-vista-de-cima.webp" alt="Festa do Desafio ForLife vista de cima" loading="lazy">
       <img class="gv" src="assets/edicoes/44-grupo-com-cachorro.webp" alt="Grupo de participantes com um cachorro" loading="lazy">
@@ -135,12 +134,24 @@
   </div>
 </section>
 
+<!-- MARCAS -->
+<section class="marcas" id="marcas">
+  <div class="wrap center">
+    <span class="eyebrow">Parceiros</span>
+    <h2>Marcas que já estiveram aqui.</h2>
+  </div>
+<!--MARCAS-->
+  <div class="marquee-row left"><div class="marquee-track"><span title="Akhia Medicina Esportiva"><img src="assets/marcas/cor/akhia-medicina-esportiva.png" alt="Akhia Medicina Esportiva" loading="lazy"></span><span title="Alva"><img src="assets/marcas/cor/alva.png" alt="Alva" loading="lazy"></span><span title="Austin"><img src="assets/marcas/cor/austin.png" alt="Austin" loading="lazy"></span><span title="Baly"><img src="assets/marcas/cor/baly.png" alt="Baly" loading="lazy"></span><span title="Bodytech"><img src="assets/marcas/cor/bodytech.png" alt="Bodytech" loading="lazy"></span><span title="Brava Wine"><img src="assets/marcas/cor/brava-wine.png" alt="Brava Wine" loading="lazy"></span><span title="Cafaz Corretora"><img src="assets/marcas/cor/cafaz-corretora.png" alt="Cafaz Corretora" loading="lazy"></span><span title="Cebolinha Music"><img src="assets/marcas/cor/cebolinha-music.png" alt="Cebolinha Music" loading="lazy"></span><span title="Corpo Malhado"><img src="assets/marcas/cor/corpo-malhado.png" alt="Corpo Malhado" loading="lazy"></span><span title="Crystal"><img src="assets/marcas/cor/crystal.png" alt="Crystal" loading="lazy"></span><span title="Dra Cinthya Jordao"><img src="assets/marcas/cor/dra-cinthya-jordao.png" alt="Dra Cinthya Jordao" loading="lazy"></span><span title="Emilio"><img src="assets/marcas/cor/emilio.png" alt="Emilio" loading="lazy"></span><span title="Fiat Vouga"><img src="assets/marcas/cor/fiat-vouga.png" alt="Fiat Vouga" loading="lazy"></span><span title="Fit Sweet"><img src="assets/marcas/cor/fit-sweet.png" alt="Fit Sweet" loading="lazy"></span><span title="Granja Regina"><img src="assets/marcas/cor/granja-regina.png" alt="Granja Regina" loading="lazy"></span><span title="Gurkha"><img src="assets/marcas/cor/gurkha.png" alt="Gurkha" loading="lazy"></span><span title="Id Cirurgia Plastica"><img src="assets/marcas/cor/id-cirurgia-plastica.png" alt="Id Cirurgia Plastica" loading="lazy"></span><span title="Imua Ceara Vaa"><img src="assets/marcas/cor/imua-ceara-vaa.png" alt="Imua Ceara Vaa" loading="lazy"></span><span title="Infinity Way"><img src="assets/marcas/cor/infinity-way.png" alt="Infinity Way" loading="lazy"></span><span title="Jj Fitness"><img src="assets/marcas/cor/jj-fitness.png" alt="Jj Fitness" loading="lazy"></span><span title="Le Loyn"><img src="assets/marcas/cor/le-loyn.png" alt="Le Loyn" loading="lazy"></span><span title="Leao"><img src="assets/marcas/cor/leao.png" alt="Leao" loading="lazy"></span><span title="Lovenuts"><img src="assets/marcas/cor/lovenuts.png" alt="Lovenuts" loading="lazy"></span><span title="Manu Paes Artesanais"><img src="assets/marcas/cor/manu-paes-artesanais.png" alt="Manu Paes Artesanais" loading="lazy"></span><span aria-hidden="true"><img src="assets/marcas/cor/akhia-medicina-esportiva.png" alt="" loading="lazy"></span><span aria-hidden="true"><img src="assets/marcas/cor/alva.png" alt="" loading="lazy"></span><span aria-hidden="true"><img src="assets/marcas/cor/austin.png" alt="" loading="lazy"></span><span aria-hidden="true"><img src="assets/marcas/cor/baly.png" alt="" loading="lazy"></span><span aria-hidden="true"><img src="assets/marcas/cor/bodytech.png" alt="" loading="lazy"></span><span aria-hidden="true"><img src="assets/marcas/cor/brava-wine.png" alt="" loading="lazy"></span><span aria-hidden="true"><img src="assets/marcas/cor/cafaz-corretora.png" alt="" loading="lazy"></span><span aria-hidden="true"><img src="assets/marcas/cor/cebolinha-music.png" alt="" loading="lazy"></span><span aria-hidden="true"><img src="assets/marcas/cor/corpo-malhado.png" alt="" loading="lazy"></span><span aria-hidden="true"><img src="assets/marcas/cor/crystal.png" alt="" loading="lazy"></span><span aria-hidden="true"><img src="assets/marcas/cor/dra-cinthya-jordao.png" alt="" loading="lazy"></span><span aria-hidden="true"><img src="assets/marcas/cor/emilio.png" alt="" loading="lazy"></span><span aria-hidden="true"><img src="assets/marcas/cor/fiat-vouga.png" alt="" loading="lazy"></span><span aria-hidden="true"><img src="assets/marcas/cor/fit-sweet.png" alt="" loading="lazy"></span><span aria-hidden="true"><img src="assets/marcas/cor/granja-regina.png" alt="" loading="lazy"></span><span aria-hidden="true"><img src="assets/marcas/cor/gurkha.png" alt="" loading="lazy"></span><span aria-hidden="true"><img src="assets/marcas/cor/id-cirurgia-plastica.png" alt="" loading="lazy"></span><span aria-hidden="true"><img src="assets/marcas/cor/imua-ceara-vaa.png" alt="" loading="lazy"></span><span aria-hidden="true"><img src="assets/marcas/cor/infinity-way.png" alt="" loading="lazy"></span><span aria-hidden="true"><img src="assets/marcas/cor/jj-fitness.png" alt="" loading="lazy"></span><span aria-hidden="true"><img src="assets/marcas/cor/le-loyn.png" alt="" loading="lazy"></span><span aria-hidden="true"><img src="assets/marcas/cor/leao.png" alt="" loading="lazy"></span><span aria-hidden="true"><img src="assets/marcas/cor/lovenuts.png" alt="" loading="lazy"></span><span aria-hidden="true"><img src="assets/marcas/cor/manu-paes-artesanais.png" alt="" loading="lazy"></span></div></div>
+  <div class="marquee-row right"><div class="marquee-track"><span title="Mundo Verde"><img src="assets/marcas/cor/mundo-verde.png" alt="Mundo Verde" loading="lazy"></span><span title="Naturalle Ice Up"><img src="assets/marcas/cor/naturalle-ice-up.png" alt="Naturalle Ice Up" loading="lazy"></span><span title="Orla Fitness"><img src="assets/marcas/cor/orla-fitness.png" alt="Orla Fitness" loading="lazy"></span><span title="Pague Menos"><img src="assets/marcas/cor/pague-menos.png" alt="Pague Menos" loading="lazy"></span><span title="Pao De Acucar"><img src="assets/marcas/cor/pao-de-acucar.png" alt="Pao De Acucar" loading="lazy"></span><span title="Pomar"><img src="assets/marcas/cor/pomar.png" alt="Pomar" loading="lazy"></span><span title="Powerade"><img src="assets/marcas/cor/powerade.png" alt="Powerade" loading="lazy"></span><span title="Prm Fitness"><img src="assets/marcas/cor/prm-fitness.png" alt="Prm Fitness" loading="lazy"></span><span title="Prof Abaete Neto"><img src="assets/marcas/cor/prof-abaete-neto.png" alt="Prof Abaete Neto" loading="lazy"></span><span title="Reign"><img src="assets/marcas/cor/reign.png" alt="Reign" loading="lazy"></span><span title="Resenha Km"><img src="assets/marcas/cor/resenha-km.png" alt="Resenha Km" loading="lazy"></span><span title="Rj Distribuidora"><img src="assets/marcas/cor/rj-distribuidora.png" alt="Rj Distribuidora" loading="lazy"></span><span title="Santa Clara"><img src="assets/marcas/cor/santa-clara.png" alt="Santa Clara" loading="lazy"></span><span title="Sas Team"><img src="assets/marcas/cor/sas-team.png" alt="Sas Team" loading="lazy"></span><span title="Sf Sport"><img src="assets/marcas/cor/sf-sport.png" alt="Sf Sport" loading="lazy"></span><span title="Sharks Sports"><img src="assets/marcas/cor/sharks-sports.png" alt="Sharks Sports" loading="lazy"></span><span title="Sos Sorvetes"><img src="assets/marcas/cor/sos-sorvetes.png" alt="Sos Sorvetes" loading="lazy"></span><span title="Soulcoco"><img src="assets/marcas/cor/soulcoco.png" alt="Soulcoco" loading="lazy"></span><span title="Spine Beach Tennis"><img src="assets/marcas/cor/spine-beach-tennis.png" alt="Spine Beach Tennis" loading="lazy"></span><span title="Suco Jandaia"><img src="assets/marcas/cor/suco-jandaia.png" alt="Suco Jandaia" loading="lazy"></span><span title="Super Lagoa"><img src="assets/marcas/cor/super-lagoa.png" alt="Super Lagoa" loading="lazy"></span><span title="Tempo Fm"><img src="assets/marcas/cor/tempo-fm.png" alt="Tempo Fm" loading="lazy"></span><span title="Trio"><img src="assets/marcas/cor/trio.png" alt="Trio" loading="lazy"></span><span title="Yobem"><img src="assets/marcas/cor/yobem.png" alt="Yobem" loading="lazy"></span><span aria-hidden="true"><img src="assets/marcas/cor/mundo-verde.png" alt="" loading="lazy"></span><span aria-hidden="true"><img src="assets/marcas/cor/naturalle-ice-up.png" alt="" loading="lazy"></span><span aria-hidden="true"><img src="assets/marcas/cor/orla-fitness.png" alt="" loading="lazy"></span><span aria-hidden="true"><img src="assets/marcas/cor/pague-menos.png" alt="" loading="lazy"></span><span aria-hidden="true"><img src="assets/marcas/cor/pao-de-acucar.png" alt="" loading="lazy"></span><span aria-hidden="true"><img src="assets/marcas/cor/pomar.png" alt="" loading="lazy"></span><span aria-hidden="true"><img src="assets/marcas/cor/powerade.png" alt="" loading="lazy"></span><span aria-hidden="true"><img src="assets/marcas/cor/prm-fitness.png" alt="" loading="lazy"></span><span aria-hidden="true"><img src="assets/marcas/cor/prof-abaete-neto.png" alt="" loading="lazy"></span><span aria-hidden="true"><img src="assets/marcas/cor/reign.png" alt="" loading="lazy"></span><span aria-hidden="true"><img src="assets/marcas/cor/resenha-km.png" alt="" loading="lazy"></span><span aria-hidden="true"><img src="assets/marcas/cor/rj-distribuidora.png" alt="" loading="lazy"></span><span aria-hidden="true"><img src="assets/marcas/cor/santa-clara.png" alt="" loading="lazy"></span><span aria-hidden="true"><img src="assets/marcas/cor/sas-team.png" alt="" loading="lazy"></span><span aria-hidden="true"><img src="assets/marcas/cor/sf-sport.png" alt="" loading="lazy"></span><span aria-hidden="true"><img src="assets/marcas/cor/sharks-sports.png" alt="" loading="lazy"></span><span aria-hidden="true"><img src="assets/marcas/cor/sos-sorvetes.png" alt="" loading="lazy"></span><span aria-hidden="true"><img src="assets/marcas/cor/soulcoco.png" alt="" loading="lazy"></span><span aria-hidden="true"><img src="assets/marcas/cor/spine-beach-tennis.png" alt="" loading="lazy"></span><span aria-hidden="true"><img src="assets/marcas/cor/suco-jandaia.png" alt="" loading="lazy"></span><span aria-hidden="true"><img src="assets/marcas/cor/super-lagoa.png" alt="" loading="lazy"></span><span aria-hidden="true"><img src="assets/marcas/cor/tempo-fm.png" alt="" loading="lazy"></span><span aria-hidden="true"><img src="assets/marcas/cor/trio.png" alt="" loading="lazy"></span><span aria-hidden="true"><img src="assets/marcas/cor/yobem.png" alt="" loading="lazy"></span></div></div>
+<!--/MARCAS-->
+</section>
+
 <!-- DEPOIMENTOS -->
-<section class="sec" id="depoimentos">
-  <div class="wrap">
-    <span class="etiqueta">Depoimentos</span>
+<section class="sec-dark" id="depoimentos">
+  <div class="wrap center">
+    <span class="eyebrow">Depoimentos</span>
     <h2>Quem fez, recomenda.</h2>
-    <div class="depo" style="margin-top:40px">
+    <div class="depo" style="text-align:left">
       <blockquote>
         <p>O Desafio é, antes de qualquer coisa, um desafio de nós contra nós mesmos. É a oportunidade perfeita para uma mudança de vida, pois contamos com o apoio e a ajuda de uma super equipe e de um grupo de amigos que estão unidos pelo mesmo propósito: ganhar saúde.</p>
         <cite>Mabel Portela<small>Advogada e corredora</small></cite>
@@ -153,84 +164,13 @@
   </div>
 </section>
 
-<!-- PREMIACAO -->
-<section class="sec sec-alt" id="premiacao">
-  <div class="wrap narrow">
-    <span class="etiqueta">Premiação</span>
-    <h2>Quem se dedica, ganha.</h2>
-    <p class="sub">Prêmios para os campeões gerais masculino e feminino, para os destaques de cada equipe e sorteios dos patrocinadores, com produtos, kits e experiências. Os prêmios da 7ª edição serão anunciados em breve.</p>
-    <a class="btn" href="#inscricao">Quero concorrer</a>
-  </div>
-</section>
-
-<!-- MARCAS -->
-<section class="sec" id="marcas">
-  <div class="wrap">
-    <span class="etiqueta">Parceiros</span>
-    <h2>Marcas que já estiveram aqui.</h2>
-    <p class="sub">Quer ver sua marca no Desafio ForLife? Fale com a Central Sports pelo Instagram @centralsports.ce.</p>
-    <div class="marcas">
-<!--MARCAS-->
-      <div><img src="assets/marcas/cor/akhia-medicina-esportiva.png" alt="Akhia Medicina Esportiva" loading="lazy"></div>
-      <div><img src="assets/marcas/cor/alva.png" alt="Alva" loading="lazy"></div>
-      <div><img src="assets/marcas/cor/austin.png" alt="Austin" loading="lazy"></div>
-      <div><img src="assets/marcas/cor/baly.png" alt="Baly" loading="lazy"></div>
-      <div><img src="assets/marcas/cor/bodytech.png" alt="Bodytech" loading="lazy"></div>
-      <div><img src="assets/marcas/cor/brava-wine.png" alt="Brava Wine" loading="lazy"></div>
-      <div><img src="assets/marcas/cor/cafaz-corretora.png" alt="Cafaz Corretora" loading="lazy"></div>
-      <div><img src="assets/marcas/cor/cebolinha-music.png" alt="Cebolinha Music" loading="lazy"></div>
-      <div><img src="assets/marcas/cor/corpo-malhado.png" alt="Corpo Malhado" loading="lazy"></div>
-      <div><img src="assets/marcas/cor/crystal.png" alt="Crystal" loading="lazy"></div>
-      <div><img src="assets/marcas/cor/dra-cinthya-jordao.png" alt="Dra Cinthya Jordao" loading="lazy"></div>
-      <div><img src="assets/marcas/cor/emilio.png" alt="Emilio" loading="lazy"></div>
-      <div><img src="assets/marcas/cor/fiat-vouga.png" alt="Fiat Vouga" loading="lazy"></div>
-      <div><img src="assets/marcas/cor/fit-sweet.png" alt="Fit Sweet" loading="lazy"></div>
-      <div><img src="assets/marcas/cor/granja-regina.png" alt="Granja Regina" loading="lazy"></div>
-      <div><img src="assets/marcas/cor/gurkha.png" alt="Gurkha" loading="lazy"></div>
-      <div><img src="assets/marcas/cor/id-cirurgia-plastica.png" alt="Id Cirurgia Plastica" loading="lazy"></div>
-      <div><img src="assets/marcas/cor/imua-ceara-vaa.png" alt="Imua Ceara Vaa" loading="lazy"></div>
-      <div><img src="assets/marcas/cor/infinity-way.png" alt="Infinity Way" loading="lazy"></div>
-      <div><img src="assets/marcas/cor/jj-fitness.png" alt="Jj Fitness" loading="lazy"></div>
-      <div><img src="assets/marcas/cor/le-loyn.png" alt="Le Loyn" loading="lazy"></div>
-      <div><img src="assets/marcas/cor/leao.png" alt="Leao" loading="lazy"></div>
-      <div><img src="assets/marcas/cor/lovenuts.png" alt="Lovenuts" loading="lazy"></div>
-      <div><img src="assets/marcas/cor/manu-paes-artesanais.png" alt="Manu Paes Artesanais" loading="lazy"></div>
-      <div><img src="assets/marcas/cor/mundo-verde.png" alt="Mundo Verde" loading="lazy"></div>
-      <div><img src="assets/marcas/cor/naturalle-ice-up.png" alt="Naturalle Ice Up" loading="lazy"></div>
-      <div><img src="assets/marcas/cor/orla-fitness.png" alt="Orla Fitness" loading="lazy"></div>
-      <div><img src="assets/marcas/cor/pague-menos.png" alt="Pague Menos" loading="lazy"></div>
-      <div><img src="assets/marcas/cor/pao-de-acucar.png" alt="Pao De Acucar" loading="lazy"></div>
-      <div><img src="assets/marcas/cor/pomar.png" alt="Pomar" loading="lazy"></div>
-      <div><img src="assets/marcas/cor/powerade.png" alt="Powerade" loading="lazy"></div>
-      <div><img src="assets/marcas/cor/prm-fitness.png" alt="Prm Fitness" loading="lazy"></div>
-      <div><img src="assets/marcas/cor/prof-abaete-neto.png" alt="Prof Abaete Neto" loading="lazy"></div>
-      <div><img src="assets/marcas/cor/reign.png" alt="Reign" loading="lazy"></div>
-      <div><img src="assets/marcas/cor/resenha-km.png" alt="Resenha Km" loading="lazy"></div>
-      <div><img src="assets/marcas/cor/rj-distribuidora.png" alt="Rj Distribuidora" loading="lazy"></div>
-      <div><img src="assets/marcas/cor/santa-clara.png" alt="Santa Clara" loading="lazy"></div>
-      <div><img src="assets/marcas/cor/sas-team.png" alt="Sas Team" loading="lazy"></div>
-      <div><img src="assets/marcas/cor/sf-sport.png" alt="Sf Sport" loading="lazy"></div>
-      <div><img src="assets/marcas/cor/sharks-sports.png" alt="Sharks Sports" loading="lazy"></div>
-      <div><img src="assets/marcas/cor/sos-sorvetes.png" alt="Sos Sorvetes" loading="lazy"></div>
-      <div><img src="assets/marcas/cor/soulcoco.png" alt="Soulcoco" loading="lazy"></div>
-      <div><img src="assets/marcas/cor/spine-beach-tennis.png" alt="Spine Beach Tennis" loading="lazy"></div>
-      <div><img src="assets/marcas/cor/suco-jandaia.png" alt="Suco Jandaia" loading="lazy"></div>
-      <div><img src="assets/marcas/cor/super-lagoa.png" alt="Super Lagoa" loading="lazy"></div>
-      <div><img src="assets/marcas/cor/tempo-fm.png" alt="Tempo Fm" loading="lazy"></div>
-      <div><img src="assets/marcas/cor/trio.png" alt="Trio" loading="lazy"></div>
-      <div><img src="assets/marcas/cor/yobem.png" alt="Yobem" loading="lazy"></div>
-<!--/MARCAS-->
-    </div>
-  </div>
-</section>
-
 <!-- FAQ -->
-<section class="sec sec-alt" id="faq">
+<section id="faq">
   <div class="wrap narrow">
-    <span class="etiqueta">Dúvidas</span>
+    <span class="eyebrow">Dúvidas</span>
     <h2>Perguntas frequentes.</h2>
-    <div style="margin-top:36px">
-    <details><summary>Quando e onde acontece?</summary><p>A 7ª edição será em meados de março de 2027. Datas e locais serão divulgados em breve aqui e no Instagram @centralsports.ce.</p></details>
+    <div style="margin-top:32px">
+    <details><summary>Quando e onde acontece?</summary><p>A 7ª edição será em março de 2027, em Fortaleza. Datas e locais serão divulgados em breve aqui e no Instagram @centralsports.ce.</p></details>
     <details><summary>Quanto tempo dura?</summary><p>São 30 dias, com 6 encontros: festa de abertura, quatro sábados de desafio e festa de encerramento.</p></details>
     <details><summary>Como funcionam as equipes?</summary><p>Os participantes são divididos em equipes por cor, de até 50 pessoas. Elas competem entre si e acumulam pontos durante os 30 dias.</p></details>
     <details><summary>Tem acompanhamento profissional?</summary><p>Sim. Coachs acompanham a prática esportiva durante a semana e nutricionistas acompanham a dieta de cada participante.</p></details>
@@ -240,27 +180,35 @@
   </div>
 </section>
 
-<!-- INSCRICAO -->
-<section class="cta" id="inscricao">
-  <div class="cta-bg" style="background-image:url('assets/edicoes/12-grupo-coca-cola.webp')"></div>
+<!-- LISTA DE ESPERA -->
+<section class="sec-dark" id="lista">
   <div class="wrap">
-    <span class="etiqueta">7ª edição &middot; março de 2027</span>
-    <h2>Garanta sua vaga.</h2>
-    <p class="sub">As inscrições abrem em breve. Entre na lista de espera e seja avisado primeiro.</p>
-    <!-- Trocar o href pelo link de inscricao ou WhatsApp da Central Sports -->
-    <a class="btn btn-lg" href="https://www.instagram.com/centralsports.ce/" target="_blank" rel="noopener" data-todo="link-inscricao">Entrar na lista de espera</a>
+    <div class="lista-card" style="background:rgba(255,255,255,.06);border-color:rgba(255,255,255,.16)">
+      <span class="eyebrow">7ª edição · março de 2027</span>
+      <h2>Garanta sua vaga.</h2>
+      <p class="lede">As inscrições abrem em breve. Entre na lista de espera e seja avisado primeiro.</p>
+      <!-- Trocar o href pelo link de inscricao ou WhatsApp da Central Sports -->
+      <p style="margin-top:28px"><a class="btn btn-primary" href="https://www.instagram.com/centralsports.ce/" target="_blank" rel="noopener" data-todo="link-inscricao">Entrar na lista de espera</a></p>
+    </div>
   </div>
 </section>
 
 </main>
 
-<footer class="foot">
-  <div class="aneis" aria-hidden="true" style="margin-bottom:26px"><i></i><i></i><i></i></div>
-  <img src="assets/logos/central-sports-branco.png" alt="Central Sports eventos esportivos">
-  <p>Desafio ForLife é um evento Central Sports</p>
-  <p><a href="https://www.instagram.com/centralsports.ce/" target="_blank" rel="noopener">@centralsports.ce</a></p>
-  <p class="small">&copy; <span id="ano">2027</span> Central Sports. Todos os direitos reservados.</p>
+<footer class="sec-dark" style="background:#08140E;padding-block:48px 36px">
+  <div class="wrap">
+    <div class="aneis" aria-hidden="true"><i></i><i></i><i></i></div>
+    <img src="assets/logos/central-sports-branco.png" alt="Central Sports eventos esportivos">
+    <p>Desafio ForLife é um evento Central Sports</p>
+    <p><a href="https://www.instagram.com/centralsports.ce/" target="_blank" rel="noopener">@centralsports.ce</a></p>
+    <p style="font-size:13px;opacity:.6;margin-top:18px">&copy; <span id="ano">2027</span> Central Sports. Todos os direitos reservados.</p>
+  </div>
 </footer>
+
+<div class="fab">
+  <button class="f-share" id="share" aria-label="Compartilhar"><svg viewBox="0 0 24 24"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.6 13.5l6.8 4M15.4 6.5l-6.8 4"/></svg></button>
+  <a class="f-ig" href="https://www.instagram.com/centralsports.ce/" target="_blank" rel="noopener" aria-label="Instagram da Central Sports"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg></a>
+</div>
 
 <script src="js/main.js"></script>
 </body>
