@@ -107,7 +107,11 @@ header.nav{position:fixed;top:0;left:0;right:0;z-index:500;padding-block:12px;ba
 
 /* carrossel de fotos */
 .carrossel{position:relative;margin-top:36px;min-width:0;max-width:100%}
-.trilho{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 0 6px;-webkit-overflow-scrolling:touch;scrollbar-width:thin;overscroll-behavior-x:contain}
+.trilho{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 0 6px;-webkit-overflow-scrolling:touch;scrollbar-width:none;overscroll-behavior-x:contain}
+.trilho::-webkit-scrollbar{display:none}
+.pontos{display:flex;justify-content:center;gap:7px;margin:14px 0 0}
+.pontos span{width:7px;height:7px;border-radius:50%;background:rgba(204,234,205,.28);transition:background .2s}
+.pontos span.on{background:#cceacd}
 .trilho img{flex:0 0 auto;height:300px;width:auto;border-radius:16px;scroll-snap-align:start;display:block}
 .seta{position:absolute;top:50%;transform:translateY(-50%);width:44px;height:44px;border-radius:50%;border:0;background:#fff;color:#2e4330;font-size:26px;line-height:1;cursor:pointer;box-shadow:0 6px 18px rgba(0,0,0,.25);z-index:3}
 .seta.ant{left:8px}.seta.prox{right:8px}
