@@ -25,9 +25,9 @@ def faixa(arquivos, prefixo, sentido):
         for f in arquivos:
             slug = os.path.splitext(f)[0]
             if oculto:
-                out.append(f'<span aria-hidden="true"><img src="{prefixo}assets/marcas/verde/{f}" alt="" loading="lazy"></span>')
+                out.append(f'<span aria-hidden="true"><img src="{prefixo}assets/marcas/verde/{f}" alt=""></span>')
             else:
-                out.append(f'<span title="{nome_legivel(slug)}"><img src="{prefixo}assets/marcas/verde/{f}" alt="{nome_legivel(slug)}" loading="lazy"></span>')
+                out.append(f'<span title="{nome_legivel(slug)}"><img src="{prefixo}assets/marcas/verde/{f}" alt="{nome_legivel(slug)}"></span>')
         return ''.join(out)
     return f'  <div class="marquee-row {sentido}"><div class="marquee-track">{itens(False)}{itens(True)}</div></div>'
 

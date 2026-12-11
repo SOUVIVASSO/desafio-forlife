@@ -131,9 +131,9 @@ header.nav{position:fixed;top:0;left:0;right:0;z-index:500;padding-block:12px;ba
 /* marcas (faixa que corre) */
 .marcas{background:var(--bg-alt);overflow:hidden}
 .marquee-row{overflow:hidden;margin-top:18px;-webkit-mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent);mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent)}
-.marquee-track{display:flex;align-items:center;gap:50px;width:max-content;animation:corre 120s linear infinite}
+.marquee-track{display:flex;align-items:center;width:max-content;animation:corre 120s linear infinite}
 .marquee-row.right .marquee-track{animation-direction:reverse}
-.marquee-track span{flex:none;width:110px;height:52px;display:flex;align-items:center;justify-content:center}
+.marquee-track span{flex:none;width:110px;height:52px;margin-right:50px;display:flex;align-items:center;justify-content:center}
 .marquee-track img{width:100%;height:100%;object-fit:contain;opacity:.92}
 @keyframes corre{to{transform:translateX(-50%)}}
 
@@ -175,3 +175,4 @@ footer a{border-bottom:1px solid var(--lima)}
   .hero{padding-top:120px}
 }
 @media(prefers-reduced-motion:reduce){.marquee-track{animation:none}}
+.center .eyebrow{text-align:center;justify-content:center}
