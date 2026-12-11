@@ -4,7 +4,7 @@ Marcas em EXCLUIR ficam de fora (baixa qualidade ou não devem aparecer)."""
 import os, re
 
 RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-PASTA = os.path.join(RAIZ, 'assets', 'marcas', 'cor')
+PASTA = os.path.join(RAIZ, 'assets', 'marcas', 'verde')
 
 # aguardando logo melhor, ou local/organizador que não é patrocinador
 EXCLUIR = {
@@ -25,9 +25,9 @@ def faixa(arquivos, prefixo, sentido):
         for f in arquivos:
             slug = os.path.splitext(f)[0]
             if oculto:
-                out.append(f'<span aria-hidden="true"><img src="{prefixo}assets/marcas/cor/{f}" alt="" loading="lazy"></span>')
+                out.append(f'<span aria-hidden="true"><img src="{prefixo}assets/marcas/verde/{f}" alt="" loading="lazy"></span>')
             else:
-                out.append(f'<span title="{nome_legivel(slug)}"><img src="{prefixo}assets/marcas/cor/{f}" alt="{nome_legivel(slug)}" loading="lazy"></span>')
+                out.append(f'<span title="{nome_legivel(slug)}"><img src="{prefixo}assets/marcas/verde/{f}" alt="{nome_legivel(slug)}" loading="lazy"></span>')
         return ''.join(out)
     return f'  <div class="marquee-row {sentido}"><div class="marquee-track">{itens(False)}{itens(True)}</div></div>'
 
