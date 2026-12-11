@@ -105,7 +105,14 @@ header.nav{position:fixed;top:0;left:0;right:0;z-index:500;padding-block:12px;ba
 .prog .festa{background:var(--dark);border-color:transparent}
 .prog .festa h3{color:#fff}.prog .festa p{color:rgba(235,245,225,.75)}.prog .festa .n{color:var(--lima)}
 
-/* galeria */
+/* carrossel de fotos */
+.carrossel{position:relative;margin-top:36px;min-width:0;max-width:100%}
+.trilho{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 0 6px;-webkit-overflow-scrolling:touch;scrollbar-width:thin;overscroll-behavior-x:contain}
+.trilho img{flex:0 0 auto;height:300px;width:auto;border-radius:16px;scroll-snap-align:start;display:block}
+.seta{position:absolute;top:50%;transform:translateY(-50%);width:44px;height:44px;border-radius:50%;border:0;background:#fff;color:#2e4330;font-size:26px;line-height:1;cursor:pointer;box-shadow:0 6px 18px rgba(0,0,0,.25);z-index:3}
+.seta.ant{left:8px}.seta.prox{right:8px}
+@media (max-width:760px){.trilho img{height:220px}.seta{display:none}}
+/* galeria (antiga) */
 .galeria{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:200px;gap:10px;margin-top:36px}
 .galeria img{width:100%;height:100%;object-fit:cover;border-radius:14px}
 .galeria .g2{grid-column:span 2}.galeria .gv{grid-row:span 2}
